@@ -1,0 +1,10 @@
+station,name,area_km2,node_subbasin,contributing_subbasins
+H0158,Pita AJ Salto,126.98,S02,S02
+H0159,San Pedro en Machachi,324.82,S01,S01
+H0143,Granobles AJ Guachalá,391.84,S07,S07
+H0144,Guachalá AJ Granobles,311.1,S06,S06
+H0148,Guayllabamba DJ Pisque,3868.46,S09,S01 S02 S03 S04 S05 S06 S07 S08 S09
+H0149,Guayllabamba en Pte. Chacapata,4684.08,S12,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S12
+H0136,Alambi en Churupamba,450.96,S11,S11
+H0150,Intag DJ Pamplona,1024.87,S14,S13 S14
+H0146,Guayllabamba DJ Alambi,6437.09,S15,S01 S02 S03 S04 S05 S06 S07 S08 S09 S10 S11 S12 S13 S14 S15
